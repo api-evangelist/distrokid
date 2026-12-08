@@ -72,37 +72,72 @@ DistroKid is a Brooklyn, New York based digital music distribution service found
 
 Everything profiled for DistroKid is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/distrokid/](https://apis.io/providers/distrokid/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [DistroKid API](https://apis.io/apis/distrokid/distrokid-api/) — DistroKid API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV2ChatRolesResponse](https://apis.io/schemas/distrokid/distrokid-get-api-v2-chat-roles-response/)
+- [GetV2TagsResponse](https://apis.io/schemas/distrokid/distrokid-get-v2-tags-response/)
+- [PostApiV2ChatChatsRequest](https://apis.io/schemas/distrokid/distrokid-post-api-v2-chat-chats-request/)
+- [PostApiV2ChatChatsResponse](https://apis.io/schemas/distrokid/distrokid-post-api-v2-chat-chats-response/)
+- [PostApiV2ChatRolesResponse](https://apis.io/schemas/distrokid/distrokid-post-api-v2-chat-roles-response/)
+- [PutApiV2ChatGoalsGoalidResponse](https://apis.io/schemas/distrokid/distrokid-put-api-v2-chat-goals-goalid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Distrokid Context](https://apis.io/jsonld/distrokid/distrokid-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DistroKid API Rules](https://apis.io/rules/distrokid/distrokid-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Distrokid Domain Security](https://apis.io/security/distrokid/distrokid-domain-security/)
-- [Distrokid Vulnerability Disclosure](https://apis.io/security/distrokid/distrokid-vulnerability-disclosure/)
+- [DistroKid Domain Security](https://apis.io/security/distrokid/distrokid-domain-security/)
+- [DistroKid Vulnerability Disclosure](https://apis.io/security/distrokid/distrokid-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [DistroKid Rate Limits](https://apis.io/rate-limits/distrokid/distrokid-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://distrokid.com)
+- [Documentation](https://developer.zendesk.com/)
+- [Getting started](https://developer.zendesk.com/documentation/conversations/getting-started/key-concepts)
 - [Pricing](https://distrokid.com/pricing/)
 - [Blog](https://distrokid.com/resources/blog/)
 
 ## API Evangelist rating
 
-**Kin Score 9.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 11.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 6.0 |
-| Access clarity | 17.1 |
+| Access clarity | 19.1 |
 
 **Agent readiness 0.0** — human-only
 
@@ -127,6 +162,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
